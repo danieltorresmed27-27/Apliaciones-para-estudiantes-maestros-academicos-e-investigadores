@@ -1,0 +1,5 @@
+{
+  "name": "Aplicacion para Crear textos a partir de un libro de Daniel Medina",
+  "description": "Herramienta avanzada para análisis de PDF y generación de contenido original basado exclusivamente en fuentes proporcionadas. Capaz de analizar texto, obtener fuentes, generar textos humanizados, indetectables a IA y con fuentes integradas y capaz de convertir texto a audio listo para descargar.",
+  "requestFramePermissions": []
+}
